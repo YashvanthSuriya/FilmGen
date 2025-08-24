@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0d10;
+  --card: #111418;
+  --muted: #9aa3af;
+  --accent: #7c5cff;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 20% -10%, rgba(124,92,255,0.25), transparent 40%),
+              radial-gradient(800px 600px at 80% 10%, rgba(0,200,255,0.18), transparent 40%),
+              var(--bg);
+  color: #e8eef7;
+}
+
+.button {
+  @apply inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-white/10 hover:bg-white/15 transition shadow-soft;
+}
+
+.card {
+  @apply bg-[color:var(--card)] rounded-2xl p-4 shadow-soft border border-white/5;
+}
