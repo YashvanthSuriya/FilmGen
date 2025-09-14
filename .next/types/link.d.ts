@@ -30,8 +30,13 @@ declare namespace __next_route_internal_types__ {
 
   type StaticRoutes = 
     | `/`
+    | `/api/enqueue/scene`
+    | `/auth/callback`
+    | `/login`
+    | `/logout`
     | `/preview`
     | `/storyFlow`
+    | `/test`
   type DynamicRoutes<T extends string = string> = never
 
   type RouteImpl<T> = 

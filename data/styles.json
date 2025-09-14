@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Ghost in the Shell",
+    "tags": ["cyberpunk", "city", "neon", "futuristic", "rooftop", "robot"],
+    "prompt": "anime style inspired by Ghost in the Shell, cyberpunk cityscapes, neon lights, cinematic shadows, futuristic atmosphere"
+  },
+  {
+    "name": "Akira",
+    "tags": ["cyberpunk", "dystopian", "motorbike", "city", "gritty", "neon"],
+    "prompt": "anime style inspired by Akira, dystopian neon city, detailed architecture, bold high-contrast lighting"
+  },
+  {
+    "name": "Studio Ghibli",
+    "tags": ["forest", "nature", "dreamy", "whimsical", "soft", "village", "kids"],
+    "prompt": "soft watercolor anime style, lush forests, whimsical characters, warm dreamy mood, pastel colors"
+  },
+  {
+    "name": "Makoto Shinkai",
+    "tags": ["sky", "sunset", "romantic", "school", "emotional", "modern", "light"],
+    "prompt": "anime style inspired by Makoto Shinkai, dramatic skies, glowing sunsets, detailed urban landscapes, emotional atmosphere"
+  },
+  {
+    "name": "Cowboy Bebop",
+    "tags": ["space", "bounty", "spaceship", "guns", "retro", "jazz", "sci-fi"],
+    "prompt": "anime style inspired by Cowboy Bebop, retro sci-fi aesthetic, space bounty hunters, moody cinematic look"
+  }
+]

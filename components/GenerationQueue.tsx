@@ -1,25 +1,33 @@
-'use client';
-import { useEffect, useState } from 'react';
+'use client'
 
-type Item = { id: string; type: 'image'|'video'; label: string; status: 'queued'|'running'|'done'|'failed' };
+import type { UIScene } from '@/lib/types'
 
-export default function GenerationQueue({ feed }:{ feed: (push:(i:Item)=>void)=>void }){
-  const [items, setItems] = useState<Item[]>([]);
-  useEffect(()=>{
-    feed((i)=> setItems(prev => [i, ...prev].slice(0,20)));
-  },[feed]);
+export default function GenerationQueue({
+  feed,
+  scenes,
+}: {
+  feed: (fn: (push: (i: any) => void) => void) => void
+  scenes?: UIScene[]
+}) {
   return (
-    <div className="card">
-      <div className="font-semibold mb-2">Queue</div>
-      <ul className="space-y-2 text-sm">
-        {items.map(it=> (
-          <li key={it.id} className="flex justify-between bg-white/5 rounded-xl px-3 py-2">
-            <span>{it.label}</span>
-            <span className="text-white/70">{it.status}</span>
-          </li>
-        ))}
-        {items.length===0 && <div className="text-white/60">No jobs yet.</div>}
-      </ul>
+    <div className="card p-4 space-y-3">
+      <h2 className="font-semibold">⚡ Generation Queue</h2>
+
+      {(!scenes || scenes.length === 0) && (
+        <p className="text-sm text-white/60">No active generations</p>
+      )}
+
+      {scenes?.map((scene) =>
+        scene.status === 'generating' ? (
+          <div
+            key={scene.id}
+            className="p-2 rounded-lg bg-indigo-600/20 text-sm text-white/80 flex justify-between"
+          >
+            <span>Scene {scene.index}</span>
+            <span className="animate-pulse">Generating…</span>
+          </div>
+        ) : null
+      )}
     </div>
-  );
+  )
 }
